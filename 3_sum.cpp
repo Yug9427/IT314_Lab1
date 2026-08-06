@@ -1,3 +1,8 @@
+#include<iostream>
+#include<vector>
+#include<algorithm>
+using namespace std;
+
 class Solution {
 public:
     vector<vector<int>> threeSum(vector<int>& nums) {
@@ -40,3 +45,16 @@ public:
         return ans;
     }
 };
+
+int main() {
+    vector<int> nums = {-1, 0, 1, 2, -1, -4};
+
+    Solution s;
+    auto ans = s.threeSum(nums);
+
+    for (auto v : ans) {
+        for (int x : v)
+            cout << x << " ";
+        cout << endl;
+    }
+}
